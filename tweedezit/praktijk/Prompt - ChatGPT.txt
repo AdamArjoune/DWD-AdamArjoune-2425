@@ -1,0 +1,103 @@
+Oefening A : Museum Kiosk
+
+We moeten een webpagina bouwen waarmee bezoekers tickets kunnen kiezen voor een museum. De HTML een de CSS zijn gegeven, we gaan samen de logica in een toegevoegde script.js document schrijven.
+
+Hier vindt u de HTML-code :
+
+En hier de CSS-inhoud :
+
+
+Wat is er gevraagd kwa logica (JavaScript) ?
+
+1. Thema wisselen en bewaren
+Met de button class="btn btn--ghost header-toggle theme-toggle" title="Schakel thema" moet de thema gewisseld worden tussen licht en donker thema. De leerkracht geeft een tip : voeg een class op <body> toe of haal het weg; de CSS staat reeds in de startcode die je krijgt.
+Bij het herladen van de pagina moet het gekozen thema bewaard blijven.
+
+Goed, we kunnen verder met de tweede functionaliteit.
+
+2. Tickets bedienen
+- elke ticketrij heeft knoppen +, - en reset
+- Definieer één click handler op de gehele lijst en bepaal binnen die handler welke knop is aangeklikt.
+- + verhoogt, - vermindert het aantal en reset zet het aantal terug op 0.
+- het aantal mag nooit negatief worden
+- de gebruiker mag ook een aantal intypen. Dit moet in de code gecontroleerd worden en indien foutief, verbeterd worden.
+
+Geef telkens de volledige JS-code terug vanaf het begin van de oefening.
+
+3. Prijs en totalen
+- Haal voor elke ticketrij de prijs uit de HTML (het element met de prijs)
+- Vermenigvuldig de prijs met de gekozen aantal en bereken zo de lijprijs
+- tel alles op tot een totaal aantal tickets en een totale prijs
+- toon de totalen rechts in het paneel en zorg dat ze onmiddelijk bij elke wijziging geüpdatet worden.
+
+Prima, naar de volgende.
+
+4. Naam invullen en knop enablen
+
+De gebruiker MOET (verplicht) een naam invullen. Pas als de naam ingevuld is + minstens één ticket gekozen is, mag de knop "Bevestig" actief zijn zoniet is het disabled.
+
+
+Goed gedaan, snel en efficient !
+
+5. Modal openen / sluiten + totaalprijs
+
+Als de gebruiker dan op "Bevestig" klikt, verschijnt een modal. Maak het zichtbaar door het juiste attributt of calss aan te passen.
+Toon de totaalprijs in de modal.
+De modal kan gesloten worden via  
+- het kruisje(X) rechtsboven
+- de knop annuleren
+- de ESC-toets
+
+De modal staat al in de HTML-code en is hidden door de CSS.
+
+Goed gedaan, snel en efficient !
+
+6. Opmerking + teller
+- In de modal staat en een tekstveld voor een opmerking. Toon ernaast hoeveel tekens er getypt zijn.
+- Beperk de tekst tot maximaal 120 tekens. Als er meer ingevoerd wordt, moet dit automatisch tegengehouden of afgeknipt worden.
+
+
+7. Alles resetten
+
+Werk de JS-functionaliteit uit zodat bij et klikken op "Alles resetten":
+- Alle ticketvelden terug op 0 staan,
+- de naam en opmerking leeggemaakt wirden
+- de samenvatting opnieuw leeg is
+- het thema gereset wordt
+
+
+
+
+Super, alles werkt prima zoals gevraagd voor deze eerste oefening Museum Kiosk.
+Zullen we dan met de tweede oefening beginnen ?
+
+
+Oefening B : TV API
+
+In deze opdracht maak je een kleine webapplicatie die begruik maakt van de TVMaze API om informatie op te zoeken over tv-series. De gebruiker voert de naam van een serie in en krijgt vervolgens een lijst van resultaten met titel, afbeelding en jaartal.
+
+De HTML en CSS zijn al hieronder voorzien.
+
+HTML :
+
+CSS :
+
+
+Uw vind in bijlage ook een pdf-document met de nodige documentatie over die API op hun website.
+
+
+Laten we terug vanaf 0 beginnen voor deze oefening met de eeste fucntionaliteit.
+
+1. Knop "Zoeken" via de console
+- Schrijf een functie die een fetch() doet met de waarde van het zoekvenster, en de resultaten teruggeeft
+- Verbind deze functie aan de zoekknop met een click event; toon het resultaat in de console
+
+2. Resultaten tonen
+- Schrijf nu een functie die de resultaten van de vorig functie omzet naar HTML
+- Voor elke serie toon je in de DOM: de titel, jaar van eerste uitzending of "-" als jaar onbekend is, een een afbeelding
+
+Geef terug de volledig JS-code terug met oefening 1 en 2
+
+3. Fouthandeling
+- Als er geen resultaten zijn, toon je de boodschap "Geen resultaten gevonden".
+- Als de server niet bereikbaar is of er een fout optreedt, toon je "Netwerkfout".
